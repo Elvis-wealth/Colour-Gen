@@ -157,3 +157,37 @@ button {
 button:hover {
   background-color: darkblue;
 }
+@media (max-width: 768px) {
+  .main {
+    gap: 1.5rem;
+    overflow: scroll;
+    scroll-behavior: smooth;
+  }
+  .h1-text h1 {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 60%;
+    white-space: nowrap;
+  }
+  .colour-box {
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+  }
+  .colours {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
+  h4 {
+    margin-bottom: 10px;
+    font-size: medium;
+    font-weight: 500;
+  }
+}
